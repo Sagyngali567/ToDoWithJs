@@ -1,0 +1,180 @@
+body {
+  height: 100vh;
+  font-family: Poppins;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-image: linear-gradient(to bottom, #f8fafc 0%, #eff6ff 100%);
+}
+
+.app {
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 640px;
+  border-radius: 16px;
+  margin-top: 32px;
+  box-shadow: 0px 25px 50px 0px rgba(219, 234, 254, 0.5);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 574px;
+  margin-bottom: 32px;
+  margin-top: 24px;
+}
+
+.header__title {
+  margin: 0;
+  font-size: 36px;
+  font-weight: bold;
+  color: #1e293b;
+}
+
+.header__subtitle {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 400;
+  color: #64748b;
+}
+
+.tasks {
+  margin-bottom: 20px;
+}
+
+.task-input {
+  min-width: 574px;
+  height: 52px;
+  margin-bottom: 32px;
+}
+
+.task-input__wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 52px;
+  width: 574px;
+}
+
+.task-input__field {
+  min-width: 454px;
+  height: 44px;
+  border: #e2e8f0 1px solid;
+  border-radius: 12px;
+  padding-left: 16px;
+  margin-right: 12px;
+}
+
+.task-input__field:focus {
+  border-color: #3b82f6;
+  outline: none;
+}
+
+.task-input__field::placeholder {
+  font-size: 16px;
+  color: #adaebc;
+}
+
+.task-input__button {
+  width: 100px;
+  height: 48px;
+  border: 0;
+  border-radius: 12px;
+  background-color: #3b82f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.task-input__icon {
+  margin-right: 8px;
+}
+
+.task-input__text {
+  color: #fff;
+}
+
+/* --------------------------- */
+/* Секция списка задач */
+/* --------------------------- */
+.tasks {
+  min-width: 574px;
+}
+
+.tasks__list {
+  width: 100%;
+}
+
+.task {
+  background-color: #f8fafc;
+  height: 75px;
+  display: flex;
+  align-items: center;
+  border-radius: 12px;
+  border: #f1f5f9 1px solid;
+  margin-bottom: 12px;
+}
+
+.task__checkbox {
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  padding: 0;
+  border: #000000 2px solid;
+  margin-left: 18px;
+}
+
+.task__text {
+  min-width: 458px;
+  margin-left: 16px;
+}
+
+.task__text--completed .task__text {
+  text-decoration: line-through;
+  color: #64748b;
+}
+
+.task__delete {
+  margin-left: 20px;
+  width: 30px;
+  height: 40px;
+  border: 0;
+  background-color: #f8fafc;
+}
+
+.task__delete-icon {
+  /* Иконка удаления */
+}
+
+/* --------------------------- */
+/* Футер с информацией */
+/* --------------------------- */
+.footer {
+  margin-bottom: 32px;
+}
+
+.footer__line {
+  min-width: 574px;
+  height: 1px;
+  background-color: #e2e8f0;
+  margin-bottom: 25px;
+}
+
+.footer__stats {
+  min-width: 574px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer__total {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.footer__completed {
+  font-size: 14px;
+  color: #64748b;
+}
